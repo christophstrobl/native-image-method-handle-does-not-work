@@ -1,0 +1,36 @@
+[
+  {
+    "name": "com.example.TestEntity",
+    "allPublicFields": true,
+    "allDeclaredFields": true,
+    "allPublicConstructors": true,
+    "allDeclaredConstructors": true,
+    "allPublicMethods": true,
+    "allDeclaredMethods": true,
+    "allPublicClasses": true,
+    "allDeclaredClasses": true,
+    "unsafeAllocated": true,
+    "methods": [
+      {
+        "name": "getId",
+        "parameterTypes": [ ]
+      },
+      {
+        "name": "isActive",
+        "parameterTypes": [ ]
+      },
+      {
+        "name": "setActive",
+        "parameterTypes": [
+          "boolean"
+        ]
+      },
+      {
+        "name": "setId",
+        "parameterTypes": [
+          "java.lang.Long"
+        ]
+      }
+    ]
+  }
+]
